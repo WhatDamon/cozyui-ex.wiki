@@ -1,0 +1,8 @@
+# Welcome to the homepage of CozyUI Ex Wiki.
+
+![Cover](https://cdn.modrinth.com/data/jrC5r3Mp/images/37ebbcdd5ee29548fd194f5e292258055825afa7.png)
+
+>[!WARNING]
+>Still in progress, some details may not be handled very well, please forgive 😥!
+
+You can select the pages you want to see in **Table of Contents**!
