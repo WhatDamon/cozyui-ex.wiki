@@ -16,7 +16,7 @@ Also check out the mods officially supported by CozyUI+ [here](https://github.co
 | Name                                                         | Status of support                                | Released?       |
 | ------------------------------------------------------------ | ------------------------------------------------ | --------------- |
 | [Auth Me](https://modrinth.com/mod/auth-me)                  | 🟢 Close to Perfect                               | ✅ True:  α0.1   |
-| [Better Advancements](https://modrinth.com/mod/better-advancements) | 🔴 Need more tests                                | ✅ True:  α0.1   |
+| [Better Advancements](https://modrinth.com/mod/better-advancements) | 🟢 Close to Perfect (PENDING)                     | ✅ True:  α0.1   |
 | [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue) | 🟢 Close to Perfects                              | ✅ True:  α0.3   |
 | [Chat Patches](https://modrinth.com/mod/chatpatches)         | 🟢 Close to Perfects                              | ↩️ Pending: α0.4 |
 | [Cherished Worlds](https://modrinth.com/mod/cherished-worlds) | ✅ Perfect                                        | ✅ True:  α0.3   |
