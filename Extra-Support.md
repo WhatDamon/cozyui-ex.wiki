@@ -9,8 +9,8 @@ Also check out the mods officially supported by CozyUI+ [here](https://github.co
 For the following, it will be removed in the future when CozyUI+ mainline supports these textures!
 
 - **25w20a+**
-  - Now Playing Toast 
-  -  `/dialog` page warning button
+  - Now Playing Toast (↩️ Pending: α0.4)
+  -  `/dialog` page warning button (↩️ Pending: α0.4)
 
 ## Formally Support
 
@@ -52,6 +52,16 @@ For the following, it will be removed in the future when CozyUI+ mainline suppor
 | [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage) | 🔴 Need more tests                                | ✅ True:  α0.2   |
 | [XaeroPlus](https://modrinth.com/mod/xaeroplus/)             | ✅ Perfect                                        | ✅ True:  α0.3   |
 
+## Accidentally Support
+
+The following mods we didn't support voluntarily , but they automatically use existing resources and use CozyUI+ as their UI style.
+
+| Name                                              | Status of support | Note                       |
+| ------------------------------------------------- | ----------------- | -------------------------- |
+| [JourneyMap](https://modrinth.com/mod/journeymap) | ✅ Perfect         | Please use *Purist* theme! |
+
+There may be more, feel free to point them out in [Discussions](https://github.com/WhatDamon/cozyui-ex/discussions) if you find them!
+
 ## Won't Support
 
 For the following, due to serious issues with mod support for this resource pack (e.g., misaligned textures), support will not be added voluntarily until they fix the issues!
@@ -59,8 +69,6 @@ For the following, due to serious issues with mod support for this resource pack
 | Name                                                         | Tested Version                                               | Why?                |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------- |
 | [Inventory Tabs](https://modrinth.com/mod/inventory-tabs/versions) | [1.4.3+1.21](https://modrinth.com/mod/inventory-tabs/version/1.4.3+1.21) | Textures misaligned |
-
-
 
 [^1]: Including Ponder.
 [^2]: Haven't test on [Oculus](https://modrinth.com/mod/oculus)!
