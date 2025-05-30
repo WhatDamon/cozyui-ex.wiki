@@ -4,14 +4,24 @@ Here you can learn about CozyUI Ex's support for mods.
 
 Also check out the mods officially supported by CozyUI+ [here](https://github.com/Fogg05/CozyUI-Plus?tab=readme-ov-file#-covered-mods---%E4%BD%9C%E5%93%81%E9%80%82%E9%85%8D%E8%BF%87%E7%9A%84mod)!
 
-## Snapshots
+## Temporarily Support
+
+For the following, it will be removed in the future when CozyUI+ mainline supports these textures!
+
+- **25w20a+**
+  - Now Playing Toast 
+  -  `/dialog` page warning button
+
+## Formally Support
+
+### Snapshots
 
 | Name                                                      | Status of support | Released?     |
 | --------------------------------------------------------- | ----------------- | ------------- |
 | [24w14potato](https://minecraft.wiki/w/24w14potato)       | 📋In the planning  | ❌ False       |
 | [25w14craftmine](https://minecraft.wiki/w/25w14craftmine) | 🔴 Need more tests | ✅ True:  α0.1 |
 
-## Mods
+### Mods
 
 | Name                                                         | Status of support                                | Released?       |
 | ------------------------------------------------------------ | ------------------------------------------------ | --------------- |
@@ -35,14 +45,24 @@ Also check out the mods officially supported by CozyUI+ [here](https://github.co
 | [Panorama](https://modrinth.com/mod/swd-panorama)            | ✅ Perfect                                        | ✅ True:  α0.3   |
 | [Recursive Resources](https://modrinth.com/mod/recursiveresources) | 🟢 Close to Perfects                              | ✅ True:  α0.3   |
 | [ResolutionControl++](https://modrinth.com/mod/resolution-control-plus-plus) [^3] | 🟢 Close to Perfects                              | ✅ True:  α0.3   |
+| [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | ✅ Perfect                                        | ↩️ Pending: α0.4 |
 | [Show Me Your Skin!](https://modrinth.com/mod/show-me-your-skin) | 📋In the planning                                 | ❌ False         |
 | [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | 🟡 Flawed and needs improvement                   | ✅ True:  α0.2   |
 | [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) | 📋In the planning                                 | ❌ False         |
 | [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage) | 🔴 Need more tests                                | ✅ True:  α0.2   |
 | [XaeroPlus](https://modrinth.com/mod/xaeroplus/)             | ✅ Perfect                                        | ✅ True:  α0.3   |
 
-[^1]: Including Ponder.
+## Won't Support
 
+For the following, due to serious issues with mod support for this resource pack (e.g., misaligned textures), support will not be added voluntarily until they fix the issues!
+
+| Name                                                         | Tested Version                                               | Why?                |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------- |
+| [Inventory Tabs](https://modrinth.com/mod/inventory-tabs/versions) | [1.4.3+1.21](https://modrinth.com/mod/inventory-tabs/version/1.4.3+1.21) | Textures misaligned |
+
+
+
+[^1]: Including Ponder.
 [^2]: Haven't test on [Oculus](https://modrinth.com/mod/oculus)!
 
 [^3]: Haven't test on [Resolution Control](https://github.com/juliand665/Resolution-Control) and [ResolutionControl+](https://modrinth.com/mod/resolution-control-plus)!
