@@ -48,7 +48,6 @@ For the following, it will be removed in the future when CozyUI+ mainline suppor
 | [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | ✅ Perfect                                                    | ✅ True: α0.4  |
 | [Show Me Your Skin!](https://modrinth.com/mod/show-me-your-skin) | 📋In the planning ([#7](https://github.com/WhatDamon/cozyui-ex/issues/7)) | ❌ False       |
 | [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | 🟡 Flawed and needs improvement ([#2](https://github.com/WhatDamon/cozyui-ex/issues/2)) | ✅ True:  α0.2 |
-| [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) | 📋In the planning ([#8](https://github.com/WhatDamon/cozyui-ex/issues/8)) | ❌ False       |
 | [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage) | 🔴 Need more tests                                            | ✅ True:  α0.2 |
 | [XaeroPlus](https://modrinth.com/mod/xaeroplus/)             | ✅ Perfect                                                    | ✅ True:  α0.3 |
 
