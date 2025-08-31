@@ -1,6 +1,6 @@
 **Q: Will it be uploaded to CurseForge in the future?**
 
-A: I'm not going to upload this pack until after the first stable version is released in about Sept. 2025, and since CozyUI+ has already been uploaded to CurseForge, it's a no-brainer that this pack will be released on both platforms, so please be patient!
+A: I'm not going to upload this pack until after the first stable version, and since CozyUI+ has already been uploaded to CurseForge, it's a no-brainer that this pack will be released on both platforms!
 
 **Q: Can I distribute this resource pack as much as I want?**
 
@@ -8,7 +8,7 @@ A: As long as you comply with the GPLv3 license, you can distribute and use it a
 
 **Q: I want to know your timeline.**
 
-A: As mentioned above, I am planning a Sept. 2025 release for the first stable version. In July(or Aug.) 2025 this pack will enter the Beta phase, during which time updates will focus on detail polishing. Right now the pack is in Alpha, focusing on supporting more mods. By the way I need to note that the plan above may be adjusted!
+A: This project is temporary stop. [Learn more](https://github.com/WhatDamon/cozyui-ex/discussions/11).
 
 **Q: As I know, it planned to release a stable version in July, why Sept. now?**
 
