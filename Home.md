@@ -4,6 +4,8 @@
 
 >[!WARNING]
 >Still in progress, some details may not be handled very well, please forgive 😥!
+>
+> **This project is temporary stop. [Learn more](https://github.com/WhatDamon/cozyui-ex/discussions/11).**
 
 You can select the pages you want to see in **Pages**!
 
