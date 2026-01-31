@@ -6,11 +6,11 @@ Also check out the mods officially supported by CozyUI+ [here](https://github.co
 
 ## Temporarily Support
 
-For the following, it will be removed in the future when CozyUI+ mainline supports these textures!
+Following textures will be removed in the future as mainline CozyUI+ has supported them.
 
 - **25w20a+**
   - Now Playing Toast (✅ True: α0.4)
-  -  `/dialog` page warning button (✅ True: α0.4)
+  - `/dialog` page warning button (✅ True: α0.4)
 
 ## Formally Support
 
@@ -49,7 +49,7 @@ For the following, it will be removed in the future when CozyUI+ mainline suppor
 | [Show Me Your Skin!](https://modrinth.com/mod/show-me-your-skin) | 📋In the planning ([#7](https://github.com/WhatDamon/cozyui-ex/issues/7)) | ❌ False       |
 | [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | 🟡 Flawed and needs improvement ([#2](https://github.com/WhatDamon/cozyui-ex/issues/2)) | ✅ True:  α0.2 |
 | [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage) | 🔴 Need more tests                                            | ✅ True:  α0.2 |
-| [XaeroPlus](https://modrinth.com/mod/xaeroplus/)             | ✅ Perfect                                                    | ✅ True:  α0.3 |
+| [XaeroPlus](https://modrinth.com/mod/xaeroplus/)             | 😅 Require Update... ([#14](https://github.com/WhatDamon/cozyui-ex/issues/14))                                                    | ✅ True:  α0.3 |
 
 ## Accidentally Support
 
@@ -63,11 +63,34 @@ There may be more, feel free to point them out in [Discussions](https://github.c
 
 ## Won't Support
 
+### Because others have already done it
+
+> [!NOTE]
+>
+> CozyUI Ex assumes no responsibility for these resource packs. Should any issues arise, please provide feedback at the designated location specified by the respective resource pack.
+
+For the following, since support has already been provided by other community creators, we will not consider adding support for them in CozyUI Ex. You may install those resource packs alongside them to support their development.
+
+| Name                                                         | Resource Pack                                                |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) | [CozmoUI](https://modrinth.com/resourcepack/cozmoui)         |
+| [MaidAddition](https://www.curseforge.com/minecraft/mc-mods/maidaddition) | [CozmoUI](https://modrinth.com/resourcepack/cozmoui)         |
+| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | [Better GUI For Sophisticated Backpacks](https://modrinth.com/resourcepack/littermoonfishbetter-gui-for-sophisticated-backpacks) |
+| [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether) | [CozmoUI](https://modrinth.com/resourcepack/cozmoui)         |
+| [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | [CozmoUI](https://modrinth.com/resourcepack/cozmoui)         |
+| [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | [Better GUI For TravelersBackpack](https://modrinth.com/resourcepack/better-gui-for-travelersbackpack) |
+| [Touhou Little Maid](https://www.curseforge.com/minecraft/mc-mods/touhou-little-maid) | [CozmoUI](https://modrinth.com/resourcepack/cozmoui)         |
+
+### Because of some serious bugs
+
 For the following, due to serious issues with mod support for this resource pack (e.g., misaligned textures), support will not be added voluntarily until they fix the issues!
 
 | Name                                                         | Tested Version                                               | Why?                |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------- |
 | [Inventory Tabs](https://modrinth.com/mod/inventory-tabs/versions) | [1.4.3+1.21](https://modrinth.com/mod/inventory-tabs/version/1.4.3+1.21) | Textures misaligned |
+
+
+
 
 [^1]: Including Ponder.
 
